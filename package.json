@@ -1,0 +1,30 @@
+{
+  "name": "droppy-desktop-water-pet",
+  "version": "3.1.0",
+  "description": "A local-first desktop hydration companion with an interactive animated pet, configurable reminders, and hydration history.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "check": "node --check main.js && node --check preload.js && node --check settingsPreload.js && node --check script.js && node --check settingsScript.js && node --check hydration.js && node --check tests/hydration.test.js"
+  },
+  "keywords": [
+    "electron",
+    "desktop-pet",
+    "hydration",
+    "water-reminder",
+    "productivity"
+  ],
+  "author": "Droppy contributors",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "electron": "^43.1.0"
+  },
+  "dependencies": {
+    "electron-store": "^11.0.2"
+  }
+}

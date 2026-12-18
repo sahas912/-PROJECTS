@@ -1,34 +1,11 @@
 # Contributing
 
-Thank you for considering a contribution to this independent Ivy Wallet fork.
+Thanks for considering a contribution to Droppy.
 
-## Before opening a pull request
+1. Fork the repository and create a focused feature branch.
+2. Install dependencies with `npm ci`.
+3. Make the smallest change that solves the issue.
+4. Run `npm test` and `npm run check` before opening a pull request.
+5. Describe the user-facing change and include screenshots for UI changes when useful.
 
-1. Check existing issues and discussions to avoid duplicate work.
-2. Keep changes focused and explain the user problem they solve.
-3. Preserve the existing modular architecture and Kotlin/Compose conventions.
-4. Add or update tests for behavior changes.
-5. Do not commit credentials, signing keys, personal finance data, or local configuration.
-
-## Local verification
-
-Use JDK 17 and run the relevant checks from the repository root:
-
-```bash
-./gradlew testDebugUnitTest
-./gradlew lintDebug
-./gradlew assembleDebug
-```
-
-If a check cannot be run locally, mention that clearly in the pull request.
-
-## Pull requests
-
-Include:
-
-- A concise description of the change and its motivation.
-- Screenshots or a short recording for UI changes.
-- Tests added or updated.
-- Any migration, compatibility, privacy, or security implications.
-
-By submitting a contribution, you agree that it will be distributed under the repository's GPL-3.0 license, subject to applicable rights and notices.
+Please do not commit `node_modules`, build output, personal hydration records, logs, or secrets. Keep hydration totals based only on water amounts explicitly entered by the user; reminders must never count as consumed water.
